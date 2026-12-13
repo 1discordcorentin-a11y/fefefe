@@ -1,0 +1,3 @@
+-- oink.industries
+-- lua source: gamemodes/darkrp/gamemode/modules/weaponcards/cl_weaponcards_card.lua
+return gluapack()()
